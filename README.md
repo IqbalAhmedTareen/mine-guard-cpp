@@ -1,9 +1,12 @@
+![MINE GUARD Banner](assets/banner.jpg)
+
 # MINE GUARD — Coal Mine Safety & Crew Management System
 
-![C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?logo=cplusplus&logoColor=white)
-![Modules](https://img.shields.io/badge/Modules-12-brightgreen)
-![Warnings](https://img.shields.io/badge/Compiler_Warnings-0-success)
-![Course](https://img.shields.io/badge/Course-FCP_Lab_(BS_AI)-orange)
+![C++](https://img.shields.io/badge/Language-C%2B%2B-111111?style=flat-square&logo=cplusplus&logoColor=white)
+![Modules](https://img.shields.io/badge/Modules-12-146c43?style=flat-square)
+![Warnings](https://img.shields.io/badge/Compiler_Warnings-0-0f5132?style=flat-square)
+![Release](https://img.shields.io/badge/Release-v1.0.0-111111?style=flat-square)
+![Course](https://img.shields.io/badge/Course-FCP_Lab_(BS_AI)-146c43?style=flat-square)
 
 A modular, menu-driven C++ console application built for **Sor Range Colliery, Quetta** to automate shift authentication, miner tag validation, worker fitness checks, methane gas monitoring, recursive escape-route planning, crew assignment, emergency oxygen planning, audit logging, and shift reporting.
 
