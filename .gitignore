@@ -7,5 +7,6 @@
 rejected.txt
 mine_log.txt
 crew_*.txt
+!crew_requests.txt
 escape_*.txt
 shift_report_*.txt
