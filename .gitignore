@@ -1,0 +1,11 @@
+# Compiled binaries
+*.exe
+*.o
+*.out
+
+# Runtime-generated output files
+rejected.txt
+mine_log.txt
+crew_*.txt
+escape_*.txt
+shift_report_*.txt

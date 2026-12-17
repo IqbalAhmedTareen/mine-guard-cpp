@@ -1,0 +1,5 @@
+1 North_Gallery 320 140
+2 East_Drift 450 60
+3 Deep_Seam 610 200
+4 West_Panel 280 90
+5 Old_Works 520 30
