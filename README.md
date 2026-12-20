@@ -5,7 +5,7 @@
 ![C++](https://img.shields.io/badge/Language-C%2B%2B-111111?style=flat-square&logo=cplusplus&logoColor=white)
 ![Modules](https://img.shields.io/badge/Modules-12-146c43?style=flat-square)
 ![Warnings](https://img.shields.io/badge/Compiler_Warnings-0-0f5132?style=flat-square)
-![Release](https://img.shields.io/badge/Release-v1.0.0-111111?style=flat-square)
+![Release](https://img.shields.io/badge/Release-v2.0.0-111111?style=flat-square)
 ![Course](https://img.shields.io/badge/Course-FCP_Lab_(BS_AI)-146c43?style=flat-square)
 
 A modular, menu-driven C++ console application built for **Sor Range Colliery, Quetta** to automate shift authentication, miner tag validation, worker fitness checks, methane gas monitoring, recursive escape-route planning, crew assignment, emergency oxygen planning, audit logging, and shift reporting.
@@ -15,7 +15,15 @@ A modular, menu-driven C++ console application built for **Sor Range Colliery, Q
 
 ---
 
+## Shift Workflow
+
+![MINE GUARD Shift Workflow](assets/workflow.jpg)
+
+---
+
 ## Project Architecture
+
+![MINE GUARD Module Architecture](assets/architecture.jpg)
 
 The system is organized into a clean modular layout with `mine_guard.cpp` as the entry point and dedicated header files (`m2.h` – `m12.h`) for each module:
 
